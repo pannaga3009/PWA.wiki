@@ -1,4 +1,4 @@
-`js
+```javascript
 
 
 const apiKey = '3bc0fcb13a634a4ba0db6bf6603e35a1';
@@ -616,4 +616,4 @@ function doesConnectionExist() {
         createObjectStore(event.target.result);
     };
 })();
- 'js
+ '``javascript
